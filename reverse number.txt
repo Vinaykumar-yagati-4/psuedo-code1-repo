@@ -8,3 +8,20 @@ WHILE num ! = 0
 ENDWHILE
 PRINT revNum
 END
+
+
+START 
+READ num
+SET evenCount = 0
+SET oddCount = 0
+WHILE num > 0
+   SET digit = num % 10
+   IF num % 2 == 0
+   evenCount = evenCount + 1
+   ELSE
+   oddCount = oddCount + 1
+   num = num / 1o
+ENDWHILE
+PRINT "Even number count"
+PRINT "Odd number count"
+END
